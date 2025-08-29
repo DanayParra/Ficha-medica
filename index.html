@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ficha Médica</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <section class="section">
+    <div class="container">
+      <h1 class="title">Ficha Médica</h1>
+
+      <form id="fichaMedica" class="box">
+        <div class="field">
+          <label class="label" for="rut">Rut</label>
+          <div class="control">
+            <input id="rut" class="input" type="text" name="rut" placeholder="12.345.678-9" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="nombres">Nombres</label>
+          <div class="control">
+            <input id="nombres" class="input" type="text" name="nombres" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="apellidos">Apellidos</label>
+          <div class="control">
+            <input id="apellidos" class="input" type="text" name="apellidos" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="direccion">Dirección</label>
+          <div class="control">
+            <input id="direccion" class="input" type="text" name="direccion" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="telefono">Teléfono</label>
+          <div class="control">
+            <input id="telefono" class="input" type="tel" name="telefono" placeholder="+56912345678" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="email">Email</label>
+          <div class="control">
+            <input id="email" class="input" type="email" name="email" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="fechaNacimiento">Fecha de Nacimiento</label>
+          <div class="control">
+            <input id="fechaNacimiento" class="input" type="date" name="fechaNacimiento" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="estadoCivil">Estado Civil</label>
+          <div class="control">
+            <input id="estadoCivil" class="input" type="text" name="estadoCivil" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="comentarios">Comentarios</label>
+          <div class="control">
+            <input id="comentarios" class="input" type="text" name="comentarios">
+          </div>
+        </div>
+
+        <div class="field is-grouped">
+          <div class="control">
+            <button class="button is-primary" type="submit">Guardar</button>
+          </div>
+          <div class="control">
+            <button class="button is-warning" type="reset">Limpiar</button>
+          </div>
+          <div class="control">
+            <button class="button is-danger" type="button" id="cerrarBtn">Cerrar</button>
+          </div>
+        </div>
+      </form>
+
+      <!-- Buscar paciente por apellido -->
+      <div class="box">
+        <h2 class="subtitle">🔎 Buscar Paciente por Apellido</h2>
+        <div class="field has-addons">
+          <div class="control is-expanded">
+            <input id="buscarApellido" class="input" type="text" placeholder="Ingrese Apellido del paciente">
+          </div>
+          <div class="control">
+            <button id="buscarBtn" class="button is-link">Buscar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botón mostrar todos los pacientes -->
+      <div class="field">
+        <button id="mostrarTodos" class="button is-info">📄 Mostrar Todos los Pacientes</button>
+      </div>
+
+      <!-- Aquí mostraremos resultados -->
+      <div id="resultado" class="section"></div>
+
+    </div>
+  </section>
+</body>
+</html>
